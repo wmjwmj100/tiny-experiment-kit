@@ -1,0 +1,9 @@
+*.csv
+__pycache__/
+*.pyc
+*.pyo
+.Python
+build/
+dist/
+.pytest_cache/
+*.egg-info/
